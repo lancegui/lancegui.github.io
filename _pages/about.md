@@ -20,7 +20,7 @@ I am a postdoctoral researcher at the University of Mannheim, affiliated with <a
 
 I am an applied microeconomist with research interests in industrial organization and health economics. I apply novel structural modeling methods to study policy-relevant questions, with a particular focus on substance-use-related markets.
 
-You can find my CV <a href='cv/'>here</a>.
+You can find my CV <a href='/cv/'>here</a>.
 
 
 You can reach me at <a href='mailto:lance.gui@uni-mannheim.de'>lance.gui@uni-mannheim.de</a>.
